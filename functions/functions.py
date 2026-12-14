@@ -11,3 +11,8 @@ def add(a, b):
     print(f"addng {a + b}")
 
 add(7, 8)
+
+def multiply(a = 1, b= 3):
+    return a * b
+
+multiply()
